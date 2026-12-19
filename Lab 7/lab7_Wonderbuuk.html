@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="lab7_Wonderbuuk.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <title>Pastries Town</title>
+    </head>
+    <body>
+        <header>
+            <h1>Pastries Town</h1>
+            <p>Explore the variety of pastries all across the world</p>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#form">Form</a></li>
+                <li><a href="#slideshow">Slideshow</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section id="home">
+                <h2>Welcome to Pastries Town</h2>
+                <p>
+                    Pastry is a baked dough made primarily from flour, fat (like butter, lard, shortening, or oil), 
+                    and liquid, designed to be flaky, tender, or crisp for sweet or savory dishes.
+                    Come take a tour around. Look and visit all kinds of pastries to die for. 
+                </p>
+            </section>
+            <section id="form">
+                <h2>Which Pastry Matches Your Personality?</h2>
+                <div class="progress-wrapper">
+                    <div class="progress-header">
+                        <span>Quiz Progress</span>
+                        <span id="progress-text">0%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+                <form id="pastry-quiz">
+                    <div class="question">
+                    <p>1. How do you usually spend a Sunday morning?</p>
+                    <label><input type="radio" name="q1" value="croissant" required> Sipping coffee and people-watching</label>
+                    <label><input type="radio" name="q1" value="cinnamon"> Wrapped in a blanket with a good book</label>
+                    <label><input type="radio" name="q1" value="macaron"> Trying out a trendy new brunch spot</label>
+                    <label><input type="radio" name="q1" value="donut"> Spontaneous road trip or hanging with friends</label>
+                    </div>
+
+                    <div class="question">
+                    <p>2. How would your friends describe you?</p>
+                    <label><input type="radio" name="q2" value="croissant" required> Classic, layered, and a little mysterious</label>
+                    <label><input type="radio" name="q2" value="cinnamon"> Warm, comforting, and dependable</label>
+                    <label><input type="radio" name="q2" value="macaron"> Chic, detail-oriented, and vibrant</label>
+                    <label><input type="radio" name="q2" value="donut"> Fun, approachable, and the life of the party</label>
+                    </div>
+
+                    <div class="question">
+                    <p>3. Pick your ideal vacation vibe:</p>
+                    <label><input type="radio" name="q3" value="croissant" required> Art museums and historic streets in Europe</label>
+                    <label><input type="radio" name="q3" value="cinnamon"> A cozy cabin in the mountains</label>
+                    <label><input type="radio" name="q3" value="macaron"> A luxury boutique hotel by the coast</label>
+                    <label><input type="radio" name="q3" value="donut"> A lively festival or amusement park</label>
+                    </div>
+
+                    <button type="submit">Reveal My Pastry</button>
+                </form>
+                <div id="result"></div>
+            </section>
+            <section id="slideshow">
+                <h2>Pastries Carousel</h2>
+                <div class="slideshow-container">
+                    <div class="slide-fade">
+                        <img src="Pastries/pastry1.jpg" alt="Coconut Lilikoi Puff Pastries">
+                    </div>
+                    <div class="slide-fade">
+                        <img src="Pastries/pastry2.jpg" alt="Apple Turnover">
+                    </div>
+                    <div class="slide-fade">
+                        <img src="Pastries/pastry3.jpg" alt="Macaroon">
+                    </div>
+                    <div class="slide-fade">
+                        <img src="Pastries/pastry4.jpg" alt="Pain au Raisin">
+                    </div>
+                    <div class="slide-fade">
+                        <img src="Pastries/pastry5.jpg" alt="Apple Puff">
+                    </div>
+                </div>
+            </section>
+            <section id="profile">
+                <h2>Famous Pâtissier (Pastry Chef)</h2>
+                <img src="Pastries/Cedric.jpg" alt="Cédric Grolet" class="profile-image">
+                <h3 class="profile-name">Cédric Grolet</h3>
+                <div class="social-link">
+                    <a href="https://www.instagram.com/cedricgrolet/" class="social-icon"><i class="fa fa-instagram"></i></a>
+                </div>
+                <img src="Pastries/Pierre.jpg" alt="Pierre Hermé" class="profile-image">
+                <h3 class="profile-name">Pierre Hermé</h3>
+                <div class="social-link">
+                    <a href="https://www.instagram.com/pierrehermeofficial/" class="social-icon"><i class="fa fa-instagram"></i></a>
+                </div>
+            </section>
+            <section id="faq">
+                <h3>Frequently Asked Questions</h3>
+
+                <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How are my pastry results calculated?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Each answer you select adds a point to a matching pastry profile. At the end of the quiz, the pastry with the highest total score is revealed as your match.</p>
+                </div>
+                </div>
+
+                <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What happens if there is a tie between two pastries?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>If two pastries end up with the exact same score, the quiz automatically selects the first highest-scoring pastry in the tally order.</p>
+                </div>
+                </div>
+
+                <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Can I retake the quiz with different answers?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! Simply change any of your selected options and click the submit button again to recalculate your pastry personality.</p>
+                </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 S78540 | Universiti Malaysia Terengganu</p>
+        </footer>
+        <script src="PastriesForm.js"></script>
+        <script src="PastriesSlide.js"></script>
+        <script src="PastriesProfile.js"></script>
+        <script src="PastriesFAQ.js"></script>
+        <script src="lab7_Wonderbuuk.js"></script>
+    </body>
+</html>
