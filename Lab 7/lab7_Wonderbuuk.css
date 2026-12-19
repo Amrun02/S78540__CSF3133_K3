@@ -313,6 +313,24 @@ section h2 {
   transition: max-height 0.3s ease, padding 0.3s ease;
 }
 
+#form {
+  background-image:
+    linear-gradient(rgba(255, 252, 249, 0.72), rgba(255, 252, 249, 0.72)),
+    url("Pastries/form-background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#form .question {
+  background-color: rgba(251, 246, 240, 0.92);
+}
+
+#form .progress-wrapper {
+  background-color: rgba(255, 252, 249, 0.9);
+  padding: 12px 16px;
+  border-radius: 10px;
+}
 .faq-item.active .faq-answer {
   max-height: 220px;
   padding: 4px 20px 16px;
