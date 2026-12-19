@@ -1,0 +1,81 @@
+:root {
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-font-family: Arial, sans-serif;
+    --bs-body-color: #22333B;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+}
+
+.site-navbar {
+    background-color: var(--brand-dark);
+}
+
+.nav-link.active {
+    color: var(--brand-accent) !important;
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+.section-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--brand-dark);
+}
+
+.bg-sand {
+    background-color: var(--brand-sand);
+}
+
+.btn-brand-accent {
+    background-color: var(--brand-accent);
+    color: #22333B;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-brand-accent:hover {
+    background-color: #dca02e;
+    color: #22333B;
+}
+
+.hero-slide {
+    height: 75vh;
+    min-height: 420px;
+    background-size: cover;
+    background-position: center;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.hero-slide-1 {
+    background-image: linear-gradient(135deg, #0E7490, #0B3C49);
+}
+
+.hero-slide-2 {
+    background-image: linear-gradient(135deg, #164E63, #0E7490);
+}
+
+.hero-slide-3 {
+    background-image: linear-gradient(135deg, #0B3C49, #155E75);
+}
+
+.room-img {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-img-1 {
+    background-image: linear-gradient(135deg, #67C6D6, #0E7490);
+}
+
+.room-img-2 {
+    background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-img-3 {
+    background-image: linear-gradient(135deg, #A5D8DD, #0B3C49);
+}
+
+.site-footer {
+    background-color: var(--brand-dark);
+}
